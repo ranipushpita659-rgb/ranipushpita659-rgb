@@ -1,16 +1,41 @@
-## Hi there 👋
+# 👋 Hi, I'm Pushpita Rani Shorna
 
-<!--
-**ranipushpita659-rgb/ranipushpita659-rgb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 3rd Year Computer Science & Engineering (CSE) Student  
+💻 Problem Solving & Learning new things
+📍 Based in Bangladesh  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- 🔭 Currently working on academic projects  
+- 🌱 Learning: Data Structures, Algorithms and Software Development
+- 💡 Interested in: Software Engineering, and System Design  
+- ⚡ Fun fact: I enjoy solving coding problems 
+
+---
+
+## 🛠️ Skills & Technologies
+
+### Programming Languages
+- C / C++
+- Java
+- Python
+
+### Tools & Platforms
+- Git & GitHub
+- NetBeans / VS Code
+
+---
+
+## 📂 Projects
+- 🔹 **Task and Deadline Management System**  
+  JavaFX-based desktop application for managing tasks and deadlines  
+
+- 🔹 **Job portal System for local workers**  
+  Console-based Java project using OOP concepts  
+
+---
+
+## 📊 GitHub Stats
+```bash
+# You can replace 'your-username' with your GitHub username
