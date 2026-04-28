@@ -37,5 +37,7 @@
 ---
 
 ## 📊 GitHub Stats
-```bash
-# You can replace 'your-username' with your GitHub username
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ranipushpita659-rgb&show_icons=true&theme=default)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ranipushpita659-rgb&layout=compact)
